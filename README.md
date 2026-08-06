@@ -1,4 +1,4 @@
-# grannev.github.io
+# grannev.codegarage.info
 
 This is a static personal website with a retro aesthetic inspired by Rebuild
 the World and Unix Wizards.
