@@ -1,0 +1,192 @@
+html {
+	scrollbar-gutter: stable;
+}
+
+body {
+	background-color: #0d1117;
+	padding: 0;
+	margin: 25px auto;
+	max-width: 825px;
+	line-height: 1.6;
+	font-size: 18px;
+	color: #fee;
+}
+
+p {
+	font-size: 22px;
+	text-align: justify;
+}
+
+.bash,
+.bash-p,
+.bash-dir,
+.bash-exec,
+.bash-title,
+.bash-window {
+	display: inline-block;
+	padding: 10px;
+	font-size: 18px;
+	box-sizing: border-box;
+	background-color: #161b22;
+	color: #fee;
+	text-decoration: none;
+	font-family: monospace;
+}
+
+.bash-title {
+	display: block;
+	font-size: 2em;
+	font-weight: bold;
+}
+
+.bash-dir {
+	color: #87cefa;
+}
+
+.bash-dir:hover {
+	font-weight: bold;
+}
+
+.bash-exec {
+	color: #87ce12;
+}
+
+.bash-exec:hover {
+	font-weight: bold;
+}
+
+.bash-window {
+	display: block;
+	width: 100%;
+}
+
+.bash-p {
+	padding: 3px;
+	border-radius: 8px;
+}
+
+.fetch-window {
+	margin-bottom: 16px;
+	overflow: hidden;
+}
+
+.fetch-output {
+	display: flex;
+	align-items: center;
+	gap: 24px;
+}
+
+.ascii {
+	flex: 0 0 auto;
+	margin: 0;
+	width: 285px;
+	height: auto;
+}
+
+.fetch-info {
+	min-width: 0;
+	line-height: 1.65;
+}
+
+.fetch-info strong,
+.fetch-label {
+	color: #87ce12;
+}
+
+.fetch-rule {
+	color: #8b949e;
+}
+
+.contact-row {
+	display: flex;
+	align-items: center;
+}
+
+.contact-name {
+	width: 120px;
+	flex-shrink: 0;
+}
+
+.contact-action {
+	width: 140px;
+	text-align: center;
+	white-space: nowrap;
+}
+
+.lang-link {
+	position: fixed;
+	padding: 5px 15px;
+	top: 20px;
+	right: 20px;
+	border-radius: 8px;
+	background-color: #161b22;
+	text-decoration: none;
+	color: #fee;
+	font-family: monospace;
+}
+
+.lang-link:hover {
+	font-weight: bold;
+}
+
+.open:hover {
+	font-weight: bold;
+}
+
+.broken-wall {
+	position: relative;
+	margin: 10px;
+	aspect-ratio: 2 / 0.9;
+}
+
+.space-hole {
+	position: absolute;
+	inset: 16% 12%;
+	overflow: hidden;
+}
+
+.camerons-link {
+	position: absolute;
+	z-index: 3;
+	left: 33%;
+	top: 75%;
+	padding: 5px;
+	background: #000;
+	font: bold 14px monospace;
+	text-decoration: none;
+}
+
+.camerons-link:hover {
+	color: #fee;
+}
+
+.wall-overlay {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+	transform: scale(1.12);
+}
+
+.gif-buttons {
+	text-decoration: none;
+	display: block;
+	text-align: center;
+}
+
+@media (max-width: 650px) {
+	body {
+		margin: 70px 16px 24px;
+	}
+
+	.fetch-output {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 18px;
+	}
+
+	.ascii {
+		max-width: 100%;
+	}
+}
